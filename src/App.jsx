@@ -32,7 +32,7 @@ export default function App() {
 
         const results = await Promise.all(fetches)
 
-        console.log('API sonuçları:', results) // veriler konsola yazdırılıyor mu kontrol et
+        console.log('API sonuçları:', results)
 
         setActivitiesData(results)
       } catch (error) {
